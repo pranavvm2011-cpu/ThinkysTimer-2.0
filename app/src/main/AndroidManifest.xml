@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
@@ -10,7 +11,7 @@
         android:supportsRtl="true">
 
         <activity
-            android:name=".MainActivity"
+            android:name="com.thinkys.timer.MainActivity"
             android:exported="true">
 
             <intent-filter>
@@ -21,7 +22,7 @@
         </activity>
 
         <service
-            android:name=".FloatingTimerService"
+            android:name="com.thinkys.timer.FloatingTimerService"
             android:exported="false" />
 
     </application>
